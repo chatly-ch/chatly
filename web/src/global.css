@@ -1,0 +1,150 @@
+@import 'tailwindcss';
+/* 项目特殊样式 */
+@import './assets/styles/common.css';
+@import './assets/styles/github-markdown.css';
+
+
+@config '../tailwind.config.js';
+
+@theme {
+  --spacing: 1px;
+  --default-transition-duration: 0.3s;
+
+  @keyframes dot-pulse {
+
+    0%,
+    100% {
+      transform: scale(1);
+      background-color: #acbdff;
+    }
+
+    50% {
+      transform: scale(1.5);
+      /* 4px * 1.5 = 6px */
+      background-color: #4040ff;
+    }
+  }
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: bold;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+
+  &:hover {
+    color: #0056b3;
+  }
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  height: 100%;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 为 IE、Edge 和 Firefox 提供支持 */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  /* IE 和 Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.delay-400ms {
+  animation-delay: 0.4s !important;
+}
+
+.delay-0ms {
+  animation-delay: 0s !important;
+}
+
+.delay-800ms {
+  animation-delay: 0.8s !important;
+}
+
+.lottie {
+  height: 80px !important;
+}
+
+/* 针对整个页面的滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  /* 垂直滚动条宽度 */
+  height: 8px;
+  /* 水平滚动条高度 */
+}
+
+/* 滚动条轨道 */
+::-webkit-scrollbar-track {
+  background: #222;
+  /* 轨道黑色背景 */
+  border-radius: 4px;
+}
+
+/* 滚动条滑块 */
+::-webkit-scrollbar-thumb {
+  background: #555;
+  /* 滑块深灰色 */
+  border-radius: 4px;
+}
+
+/* 滚动条滑块悬停状态 */
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+  /* 悬停时稍亮一点的灰色 */
+}
+
+/* 滚动条角落（水平和垂直滚动条交汇处） */
+::-webkit-scrollbar-corner {
+  background: #222;
+  /* 角落黑色背景 */
+}
+
+/* 适用于特定元素的滚动条（例如某个div） */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}

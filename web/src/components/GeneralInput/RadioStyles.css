@@ -1,0 +1,39 @@
+/* 自定义 Radio Group 容器样式 */
+.custom-radio-group {
+  margin: 10px 0;
+  /* 其他容器样式 */
+}
+
+/* 隐藏第二个按钮的 before 伪元素 */
+.custom-radio-group .ant-radio-button-wrapper:nth-child(2)::before {
+  display: none !important;
+}
+
+/* 隐藏第二个按钮的 before 伪元素 */
+.custom-radio-group .ant-radio-button-wrapper:nth-child(3)::before {
+  display: none !important;
+}
+
+.ant-radio-button-checked {
+  border-radius: 4px;
+  background-image: linear-gradient(90deg, #4facfe 0%, #00f2fe 50%, #4facfe 100%);
+  background-size: 200% 100%;
+  /* 宽度设为200%，为动画留出移动空间 */
+
+  /* 应用动画：3秒一次循环，匀速，无限重复 */
+  animation: gradientFlow 3s linear infinite;
+
+}
+
+/* 定义动画关键帧：改变background-position */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+    /* 起始位置 */
+  }
+
+  100% {
+    background-position: 200% 50%;
+    /* 结束位置（与background-size对应） */
+  }
+}

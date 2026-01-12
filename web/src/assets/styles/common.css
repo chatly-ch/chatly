@@ -1,0 +1,18 @@
+/* styles.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.no-border-textarea:focus{
+  border: none;
+  box-shadow: none;
+}
+.no-border-textarea::placeholder {
+  color: #81858c;
+  opacity: 1;
+}
+
+.task-group{
+  @apply mb-[8px] p-8 border  rounded-md bg-[#0e1527] dark:bg-red-900/20 text-justify break-all;
+  line-break: anywhere;
+}

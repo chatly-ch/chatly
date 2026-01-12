@@ -1,0 +1,19 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/.idea
+/.agent
+/.venv
+/.vscode
+
+app/logs
+local_build.bat
+*.tar
+/static/imgitages/*
+
+__pycache__/
+*.py[cod]
+*$py.class
+/app/static
+*.bat
+
