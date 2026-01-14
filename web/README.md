@@ -12,7 +12,7 @@ yarn
 yarn dev
 ```
 
-3. 在浏览器中打开 http://localhost:3000 查看应用。
+3. 在浏览器中打开 http://localhost:3001 查看应用。
 
 ## 可用脚本
 
